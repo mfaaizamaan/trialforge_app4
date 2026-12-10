@@ -1,0 +1,13 @@
+streamlit>=1.40
+duckdb>=1.0
+pandas>=2.0
+numpy
+scipy
+pydantic>=2.5
+plotly
+statsmodels
+pytest
+openpyxl  # optional: Excel files in the column mapper
+pyarrow   # optional: Parquet files
+# optional, only for live-LLM mode:
+# anthropic
